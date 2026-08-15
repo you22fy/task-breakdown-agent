@@ -1,3 +1,5 @@
+
+
 # Task Breakdown Agent
 
 :::warning
@@ -20,7 +22,7 @@ AIを活用してタスクを実行可能な単位に自動細分化するCLIツ
 
 ```bash
 git clone <repository-url>
-cd task_breakdown_agent
+cd task-breakdown-agent
 uv sync
 ```
 
@@ -217,4 +219,4 @@ src/task_breakdown_agent/
 | [google-genai](https://github.com/googleapis/python-genai) | Gemini API クライアント (gemini-2.5-flash) |
 | [Pydantic](https://docs.pydantic.dev/) | データモデルとバリデーション |
 | [python-ulid](https://github.com/mdomke/python-ulid) | 主キー生成 (ULID) |
-| [python-dotenv](https://github.com/theskumar/python-dotenv) | .env ファイルの読み込み
+| [python-dotenv](https://github.com/theskumar/python-dotenv) | .env ファイルの読み込み |
